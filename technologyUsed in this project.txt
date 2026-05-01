@@ -1,0 +1,26 @@
+List of the technology:-
+=========================
+front end technologies
+1.React.js (with Hooks — useState, useEffect, useRef)
+2.React Router v6
+2.Axios (via custom API utility for HTTP requests)
+3.CSS (custom quiz.css stylesheet)
+
+Backend
+5. Node.js
+6. Express.js (REST API with router)
+7. SQLite (via custom database wrapper with run/get/all helpers)
+8. Multer (file upload middleware)
+9. JWT Authentication (via custom auth middleware)
+AI / ML
+10. Ollama (local AI runtime)
+11. Gemma 3 (Google's open-source LLM, run locally via Ollama)
+File Processing
+12. pdf-parse (primary PDF text extraction)
+13. pdf2json (fallback PDF extraction)
+14. mammoth (DOCX/Word file extraction)
+Networking
+15. node-fetch (for making HTTP calls to Ollama API from the backend)
+Dev & Build
+16. Create React App / Webpack (based on the bundle.js reference in the error logs, running on port 3000)
+17. nodemon or similar (backend running on port 5000)
